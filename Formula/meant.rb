@@ -1,8 +1,8 @@
 class Meant < Formula
   desc "Fix typos and write shell commands in plain English at your zsh prompt"
   homepage "https://meant.sh"
-  url "https://github.com/meant-sh/meant/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "87a0cda0e889060eb2a3b9dc37ea14f19cad20172555167420d1a10ce731022d"
+  url "https://github.com/meant-sh/meant/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "c7a556a152bb5fdbaf84893cae92038d2884580aa0ea9b43a63a8ca4c6de6e4b"
   license "MIT"
 
   # The fm command that writes the commands comes with macOS 27.
