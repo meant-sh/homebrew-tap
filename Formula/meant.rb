@@ -19,6 +19,9 @@ class Meant < Formula
 
       Then accept Apple's terms for the model and open a new terminal:
         sudo fm license
+
+      To change how meant.sh works later, run:
+        meant settings
     EOS
   end
 
