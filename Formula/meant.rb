@@ -5,6 +5,9 @@ class Meant < Formula
   sha256 "b4e02c7a151483800217665175eefcd63de6378d4b9a56d7d6a06ebaeb695e2d"
   license "MIT"
 
+  # llama.cpp runs the model trained for meant.sh, which `meant setup` offers.
+  # meant.sh works without it, so --without-llama.cpp leaves it out.
+  depends_on "llama.cpp" => :recommended
   # The fm command that writes the commands comes with macOS 27.
   depends_on macos: :golden_gate
 
@@ -19,6 +22,10 @@ class Meant < Formula
 
       Then accept Apple's terms for the model and open a new terminal:
         sudo fm license
+
+      The first new terminal offers to set up a model trained for meant.sh.
+      To see that offer again, or to remove the model, run:
+        meant setup
 
       To change how meant.sh works later, run:
         meant settings
