@@ -1,8 +1,8 @@
 class Meant < Formula
   desc "Fix typos and write shell commands in plain English at your zsh prompt"
   homepage "https://meant.sh"
-  url "https://github.com/meant-sh/meant/archive/refs/tags/v0.12.0.tar.gz"
-  sha256 "3a36d9e4c5ed5fbb8b639d14a2e488d7d47b59da2d4334c94d4ee5e75baf9e9c"
+  url "https://github.com/meant-sh/meant/archive/refs/tags/v0.13.0.tar.gz"
+  sha256 "ac9d38ca8b1cf5715546c9a669df9ecd8fa422b829d2d9b63ad09c803a3e43b0"
   license "MIT"
 
   # llama.cpp runs the model trained for meant.sh, which `meant setup` offers.
